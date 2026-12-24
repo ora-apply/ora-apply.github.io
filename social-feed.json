@@ -8,6 +8,33 @@
   "posts": [
     {
       "lang": "en",
+      "platform": "instagram",
+      "date": "2026-12-24",
+      "title": "Professors spot an AI cold email in 10 seconds (3-slide carousel)",
+      "excerpt": "Faculty read between the lines easily. When an email sounds like a bot wrote it, they figure you will hide behind AI in the lab too. Swipe through for the exact before and after, plus 3 quick checks before you hit send.",
+      "url": "https://www.instagram.com/p/DhWC8clmUuZ/",
+      "prompt": "Comment your 2-line opener or DM us your field and target country."
+    },
+    {
+      "lang": "en",
+      "platform": "x",
+      "date": "2026-12-24",
+      "title": "Professors read between the lines in 10 seconds",
+      "excerpt": "Professors read between the lines in 10 seconds. If an AI wrote your cold email, they assume you'll hide behind AI in the lab too. Labs want capable humans who are better than the AI.",
+      "url": "https://x.com/OraApply/status/2136194478272913486",
+      "prompt": "Reply with your 2-line opener and I'll tell you what a PI thinks."
+    },
+    {
+      "lang": "ar",
+      "platform": "x",
+      "date": "2026-12-24",
+      "title": "الأساتذة يميزون إيميل الذكاء الاصطناعي من أول سطرين",
+      "excerpt": "الأساتذة يميزون إيميل الذكاء الاصطناعي من أول سطرين. المختبر يريد طالباً يفكر ويجرب ويحل مشاكل حقيقية، لا قالب جاهز.",
+      "url": "https://x.com/OraApply/status/2136194451680993661",
+      "prompt": "اكتب تخصصك والدولة اللي تستهدفها بالتعليقات وبعطيك خطوة عملية للبدء."
+    },
+    {
+      "lang": "en",
       "platform": "x",
       "date": "2026-12-24",
       "title": "Good students are always needed",
