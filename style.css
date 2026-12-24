@@ -510,3 +510,41 @@ html[lang="fa"], html[lang="ar"] {
 @media (min-width: 701px) and (max-width: 1024px) {
   .site-nav { flex-wrap: wrap; justify-content: flex-end; row-gap: 6px; }
 }
+
+/* Social feed and write-to-Ora sections */
+.social-feed { border-top: 1px solid var(--line); }
+.feed-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.feed-card { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 12px; padding: 20px 22px 18px; }
+.feed-meta { margin: 0 0 10px; display: flex; align-items: center; gap: 10px; color: var(--secondary); font-size: 14.5px; }
+.feed-platform { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--ink); color: #ffffff; font-weight: 600; font-size: 13.5px; }
+.feed-platform.feed-instagram { background: var(--accent); }
+.feed-title { font-family: var(--serif); font-weight: 600; font-size: 21px; line-height: 1.3; margin: 0 0 10px; color: var(--ink); }
+.feed-title a { text-decoration: none; }
+.feed-title a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.feed-excerpt { margin: 0 0 14px; color: var(--ink-2); font-size: 16.5px; line-height: 1.6; }
+.feed-prompt { margin: auto 0 12px; padding: 10px 12px; background: #fdf3e3; border-inline-start: 3px solid var(--accent); border-radius: 6px; color: var(--ink-2); font-size: 15.5px; line-height: 1.5; }
+.feed-link { align-self: flex-start; color: var(--ink); font-weight: 600; font-size: 16px; text-underline-offset: 3px; }
+.feed-link:hover { color: var(--accent); }
+[dir="rtl"] .feed-arrow { display: inline-block; transform: scaleX(-1); }
+.feed-invite { margin-top: 18px; background: var(--paper); border: 1.5px dashed var(--accent); border-radius: 12px; padding: 22px 24px; }
+.feed-invite h3 { font-family: var(--serif); font-weight: 600; font-size: 22px; margin: 0 0 8px; color: var(--ink); }
+.feed-invite p { margin: 0; color: var(--ink-2); font-size: 17px; }
+.feed-follow { margin-top: 26px; }
+.write-ora { background: var(--paper); border-top: 1px solid var(--line); }
+.write-prompts { list-style: none; margin: 0 0 30px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; counter-reset: wp; }
+.write-prompt { counter-increment: wp; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 22px 20px; }
+.write-prompt::before { content: counter(wp, decimal-leading-zero); display: block; font-family: var(--serif); font-style: italic; color: var(--accent); font-size: 20px; margin-bottom: 6px; }
+.write-prompt strong { display: block; font-family: var(--serif); font-weight: 600; font-size: 20px; color: var(--ink); margin-bottom: 6px; line-height: 1.35; }
+.write-prompt span { display: block; color: var(--ink-2); font-size: 16.5px; line-height: 1.6; }
+.write-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.btn-outline { background: transparent; color: var(--ink); border: 2px solid var(--ink); }
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 960px) {
+  .feed-grid, .write-prompts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .feed-grid, .write-prompts { grid-template-columns: minmax(0, 1fr); }
+  .feed-card { padding: 18px 18px 16px; }
+  .write-actions .btn { width: 100%; text-align: center; justify-content: center; }
+}
+
