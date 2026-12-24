@@ -379,7 +379,7 @@ section[id] { scroll-margin-top: 84px; }
     display: flex; flex-direction: column; align-items: stretch;
     gap: 2px; padding: 10px 0 4px;
   }
-  .brand { align-self: flex-start; padding-right: 118px; }
+  .brand { align-self: flex-start; padding-inline-end: 118px; }
   .brand-photo { width: 42px; height: 42px; }
   .brand-name { font-size: 26px; }
   .site-nav { width: 100%; justify-content: space-between; gap: 12px; }
