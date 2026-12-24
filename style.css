@@ -1,15 +1,16 @@
-/* Ora — Graduate Admissions & Funded PhD Advisor
-   High-contrast black-and-white editorial look to match Ora's portrait. */
+/* Ora Apply, graduate admissions and student coaching
+   Warm cream editorial look in the Ora Apply brand palette. */
 :root {
-  --paper: #ffffff;
-  --soft: #f6f5f1;
+  --paper: #faf7f2;
+  --soft: #f3ede3;
+  --card: #fffdf9;
   --ink: #111827;
   --ink-2: #1f2937;
   --body: #1f2937;
   --secondary: #374151;
   --line: #d6d3cb;
   --line-strong: #9ca3af;
-  --accent: #7a2e2e;      /* deep burgundy, used sparingly */
+  --accent: #b45309;      /* burnt amber, used sparingly */
   --dark: #111827;
   --dark-text: #f9fafb;
   --dark-secondary: #e5e7eb;
@@ -41,7 +42,7 @@ a { color: inherit; }
 
 /* Header */
 .site-header {
-  background: #ffffff;
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
   position: sticky; top: 0; z-index: 5;
 }
@@ -74,7 +75,7 @@ a { color: inherit; }
   font-size: 13.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
   color: var(--accent);
 }
-.eyebrow.light { color: #f3d9d9; }
+.eyebrow.light { color: #fcd9a8; }
 .rule { display: inline-block; width: 34px; height: 2px; background: currentColor; flex: none; }
 
 /* Hero */
@@ -150,7 +151,7 @@ a { color: inherit; }
   gap: 22px;
 }
 .service {
-  background: #ffffff;
+  background: var(--card);
   border: 1px solid var(--line);
   border-top: 4px solid var(--ink);
   border-radius: 8px;
@@ -229,7 +230,7 @@ section[id] { scroll-margin-top: 84px; }
 .section-intro { margin: 14px 0 0; color: var(--secondary); font-size: 18.5px; }
 .notes-list { display: grid; gap: 16px; max-width: 920px; }
 .note-card {
-  background: #ffffff; border: 1px solid var(--line); border-left: 5px solid var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--ink);
   border-radius: 8px; box-shadow: 0 1px 2px rgba(17, 24, 39, 0.05);
 }
 .note-card[open] { border-left-color: var(--accent); }
@@ -263,7 +264,7 @@ section[id] { scroll-margin-top: 84px; }
 .contact { padding: 88px 0 96px; }
 .contact-card {
   max-width: 820px; margin: 0 auto; text-align: center;
-  background: #ffffff; border: 1px solid var(--line); border-top: 4px solid var(--ink);
+  background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--ink);
   border-radius: 10px; padding: 52px 48px 50px;
   box-shadow: 0 18px 40px -32px rgba(17, 24, 39, 0.4);
 }
@@ -317,4 +318,104 @@ section[id] { scroll-margin-top: 84px; }
   .contact-card { padding: 38px 22px 36px; }
   .btn { width: 100%; text-align: center; }
   .hero-actions { gap: 20px; }
+}
+
+/* Link chips: comfy tap targets for social and email links */
+.link-chips {
+  list-style: none; margin: 8px 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.link-chips-center { justify-content: center; margin-top: 6px; }
+.link-chips a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; min-width: 44px; padding: 6px 16px;
+  border: 1.5px solid var(--line); border-radius: 999px;
+  background: var(--card); color: var(--ink);
+  font-weight: 600; font-size: 16px; text-decoration: none;
+}
+.link-chips a:hover { border-color: var(--accent); color: var(--accent); }
+.about-email { margin-bottom: 0; }
+.contact-langs { margin: 18px 0 0; color: var(--secondary); font-size: 17px; }
+.contact-langs a { display: inline-block; padding: 8px 6px; color: var(--ink); font-weight: 600; text-underline-offset: 4px; }
+
+/* Hero language line */
+.lang-strip { margin: 20px 0 26px; color: var(--secondary); font-size: 16.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; }
+.hero-actions { clear: both; }
+.lang-strip a { color: var(--ink); font-weight: 600; text-underline-offset: 4px; }
+.lang-strip [dir="rtl"] { unicode-bidi: isolate; }
+.lang-strip [dir="rtl"] { font-family: "Noto Naskh Arabic", "Noto Sans Arabic", var(--sans); }
+
+/* Notes: new flag, email samples, language blocks */
+.note-flag {
+  display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--accent); border: 1.5px solid var(--accent); padding: 1px 8px; border-radius: 999px; margin-inline-start: 4px;
+}
+.note-new { border-left-color: var(--accent); }
+.note-card summary { min-height: 64px; }
+.sample {
+  margin: 6px 0 18px; padding: 16px 20px;
+  background: var(--soft); border-inline-start: 4px solid var(--line-strong);
+  border-radius: 6px; font-size: 16.5px; line-height: 1.65;
+}
+.sample p { margin: 0 0 10px; }
+.sample p:last-child { margin: 0; }
+.sample-bad { color: var(--secondary); font-style: italic; }
+.sample-good { background: #fdf3e3; border-inline-start-color: var(--accent); color: var(--ink); }
+.lang-block { padding: 14px 0 4px; }
+.lang-block + .lang-block { border-top: 1px solid var(--line); margin-top: 10px; }
+.lang-block[dir="rtl"] {
+  font-family: "Noto Naskh Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, var(--sans);
+  font-size: 18.5px; line-height: 1.95; text-align: right;
+}
+.lang-name { font-weight: 700; color: var(--accent); margin-bottom: 6px !important; }
+.lang-block a { color: var(--ink); font-weight: 600; text-underline-offset: 4px; }
+.note-body a { color: var(--ink); font-weight: 600; }
+
+/* Phones and small tablets: keep the header short and every tap target easy to hit */
+@media (max-width: 700px) {
+  .site-header { position: static; }
+  .header-inner {
+    position: relative;
+    display: flex; flex-direction: column; align-items: stretch;
+    gap: 2px; padding: 10px 0 4px;
+  }
+  .brand { align-self: flex-start; padding-right: 118px; }
+  .brand-photo { width: 42px; height: 42px; }
+  .brand-name { font-size: 26px; }
+  .site-nav { width: 100%; justify-content: space-between; gap: 12px; }
+  .nav-cta { position: absolute; right: 0; top: 10px; }
+  .site-nav a:not(.nav-cta) {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 4px 0;
+  }
+  .nav-cta { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 18px; }
+  .hero { padding: 36px 0 56px; }
+  .hero-grid { gap: 44px; }
+  .portrait { width: min(100%, 240px); }
+  .text-link { display: inline-flex; align-items: center; min-height: 44px; }
+  .note-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .sample { padding: 14px 14px; font-size: 16px; }
+}
+
+/* Wider topic column so longer labels like "Professor emails" stay on one line */
+@media (min-width: 701px) {
+  .note-card summary { grid-template-columns: 190px minmax(0, 1fr) 32px; }
+  .note-body { padding-left: 232px; }
+}
+.note-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.note-topic { white-space: nowrap; }
+.note-flag { margin-inline-start: 0; }
+
+/* Tablets: keep nav labels and the Email me button on one line each */
+@media (min-width: 701px) and (max-width: 920px) {
+  .site-nav { gap: 18px; }
+  .site-nav a { white-space: nowrap; }
+  .brand-role { font-size: 11.5px; letter-spacing: 0.08em; }
+}
+
+/* Inline text links on phones get a taller touch area */
+@media (max-width: 700px) {
+  .lang-strip a, .about-signoff a, .email-plain a, .lang-block a, .note-body p a, .site-footer a {
+    display: inline-block; padding: 8px 2px;
+  }
+  .lang-strip { margin-top: 12px; }
 }
