@@ -1,11 +1,20 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "note": "Real live posts from @OraApply on X and oraapply.global on Instagram. Each language page shows only posts whose lang matches it. Add new posts at the top of the posts list with lang en, fa, ar or sw.",
   "profiles": {
     "x": "https://x.com/OraApply",
     "instagram": "https://www.instagram.com/oraapply.global/"
   },
   "posts": [
+    {
+      "lang": "ar",
+      "platform": "x",
+      "date": "2026-12-27",
+      "title": "هل تخاف أن الذكاء الاصطناعي سيأخذ مكانك؟",
+      "excerpt": "المختبرات ما زالت تحتاج أشخاصا يعملون بأيديهم، يجربون ويخطئون ويعيدون التجربة.",
+      "url": "https://x.com/OraApply/status/2137245700455121319",
+      "prompt": "اكتب تخصصك والبلد الذي تحلم بالدراسة فيه، وسأقترح عليك مختبرات ممولة تستحق المراسلة"
+    },
     {
       "lang": "en",
       "platform": "x",
