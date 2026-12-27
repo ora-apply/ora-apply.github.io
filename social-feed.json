@@ -1,9 +1,9 @@
 {
   "updated": "2026-12-26",
-  "note": "Real live posts from @OraApply on X and ora.apply on Instagram. Each language page shows only posts whose lang matches it. Add new posts at the top of the posts list with lang en, fa, ar or sw.",
+  "note": "Real live posts from @OraApply on X and oraapply.global on Instagram. Each language page shows only posts whose lang matches it. Add new posts at the top of the posts list with lang en, fa, ar or sw.",
   "profiles": {
     "x": "https://x.com/OraApply",
-    "instagram": "https://www.instagram.com/ora.apply/"
+    "instagram": "https://www.instagram.com/oraapply.global/"
   },
   "posts": [
     {
@@ -32,15 +32,6 @@
       "excerpt": "خیلی‌ها که یک روز هم پای کار واقعی نبودن میگن هوش مصنوعی کار دانشجوها رو تموم کرده. واقعیت برعکسه: استادها بیشتر از قبل دنبال آدم واقعی تو آزمایشگاه و پژوهش‌ان، نه کسی که ایمیلش رو با AI می‌فرسته.",
       "url": "https://x.com/OraApply/status/2136270921916891354",
       "prompt": "رشته و کشور هدفت رو بنویس، ۲ تا مسیر فانددار بهت بگم."
-    },
-    {
-      "lang": "en",
-      "platform": "instagram",
-      "date": "2026-12-24",
-      "title": "Getting admitted with AI doing the work is like an Olympic wrestling match (4-slide carousel)",
-      "excerpt": "Say an AI or a coach applied for you and got you the admission letter. It would be like someone else doing all your training, then dropping you straight into an Olympic wrestling match. Swipe for 4 daily reps to build real independence while you apply.",
-      "url": "https://www.instagram.com/ora.apply/p/DhWETg-GYaE/",
-      "prompt": "Save or send to a friend applying right now, and DM us your field and target country."
     },
     {
       "lang": "en",
@@ -109,15 +100,6 @@
       "lang": "en",
       "platform": "instagram",
       "date": "2026-12-24",
-      "title": "Before and after: a cold email professors skip, and one they read",
-      "excerpt": "Professors can usually tell within a few seconds when a cold email came out of ChatGPT. The one on the right is only three lines, but each line does a job.",
-      "url": "https://www.instagram.com/ora.apply/p/DhVobQMND8M/",
-      "prompt": "DM us your 2-line cold-email opener and we'll tell you honestly what works."
-    },
-    {
-      "lang": "en",
-      "platform": "instagram",
-      "date": "2026-12-24",
       "title": "Scared AI will make your degree useless?",
       "excerpt": "If you are in university right now and quietly wondering whether AI is going to wipe out your field before you even graduate, you are not alone. What labs and teams still need is harder to fake.",
       "url": "https://www.instagram.com/p/DhVg3WzN-Xx/",
@@ -158,15 +140,6 @@
       "excerpt": "Professors spot a ChatGPT cold email on line one. Labs still need good students. People who read the paper and can say what broke. Keep it short: one real detail from their work, one thing you did.",
       "url": "https://x.com/OraApply/status/2135968553430126935",
       "prompt": "Reply with the opening line of your last email to a professor."
-    },
-    {
-      "lang": "en",
-      "platform": "instagram",
-      "date": "2026-12-23",
-      "title": "Why strong applicants get ignored",
-      "excerpt": "Most strong graduate applicants get ignored because their cold email looks identical to 200 others in a professor's inbox. Specificity is what stands out: one real detail from their recent paper, under 140 words, a clean CV, and a clear ask.",
-      "url": "https://www.instagram.com/ora.apply/p/DhUSNFBtl0M/",
-      "prompt": "DM us your field and target country for funded lab pointers."
     },
     {
       "lang": "en",
