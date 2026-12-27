@@ -1,11 +1,20 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "note": "Real live posts from @OraApply on X and ora.apply on Instagram. Each language page shows only posts whose lang matches it. Add new posts at the top of the posts list with lang en, fa, ar or sw.",
   "profiles": {
     "x": "https://x.com/OraApply",
     "instagram": "https://www.instagram.com/ora.apply/"
   },
   "posts": [
+    {
+      "lang": "en",
+      "platform": "x",
+      "date": "2026-12-26",
+      "title": "AI didn't remove the real lab work. It made more of it.",
+      "excerpt": "Someone still has to calibrate the mass spec at 7am, redo field sampling after rain ruins it, and sit with a nervous patient before a trial visit. AI didn't remove that work. It made more of it.",
+      "url": "https://x.com/OraApply/status/2137002805160534386",
+      "prompt": "Want a funded PhD? Reply with your field + target country, I'll point you to labs"
+    },
     {
       "lang": "sw",
       "platform": "x",
