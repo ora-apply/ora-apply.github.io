@@ -1,11 +1,20 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "note": "Real live posts from @OraApply on X and oraapply.global on Instagram. Each language page shows only posts whose lang matches it. Add new posts at the top of the posts list with lang en, fa, ar or sw.",
   "profiles": {
     "x": "https://x.com/OraApply",
     "instagram": "https://www.instagram.com/oraapply.global/"
   },
   "posts": [
+    {
+      "lang": "en",
+      "platform": "x",
+      "date": "2026-12-28",
+      "title": "Labs need people, not a faster ChatGPT",
+      "excerpt": "A lab doesn't need you to be faster than ChatGPT. It needs someone who shows up when the cell culture looks weird and actually figures out why.",
+      "url": "https://x.com/OraApply/status/2137727532967592404",
+      "prompt": "Reply with your field + the country you want to study in and we'll point you to a few funded labs."
+    },
     {
       "lang": "sw",
       "platform": "x",
