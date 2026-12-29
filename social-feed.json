@@ -1,11 +1,20 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "note": "Real live posts from @OraApply on X and oraapply.global on Instagram. Each language page shows only posts whose lang matches it. Add new posts at the top of the posts list with lang en, fa, ar or sw.",
   "profiles": {
     "x": "https://x.com/OraApply",
     "instagram": "https://www.instagram.com/oraapply.global/"
   },
   "posts": [
+    {
+      "lang": "ar",
+      "platform": "x",
+      "date": "2026-12-29",
+      "title": "الأستاذ يعرف الإيميل المكتوب بالذكاء الاصطناعي",
+      "excerpt": "الأستاذ يقرأ عشرات الإيميلات كل أسبوع، ويعرف بسرعة إذا الرسالة مكتوبة كلها بالذكاء الاصطناعي. جملة واحدة صادقة عن بحث قرأته فعلاً أقوى من فقرة كاملة مصقولة.",
+      "url": "https://x.com/OraApply/status/2137970499942834624",
+      "prompt": "أرسل لي أول سطرين من إيميلك للبروفيسور وأقول لك رأيي بصراحة"
+    },
     {
       "lang": "en",
       "platform": "x",
